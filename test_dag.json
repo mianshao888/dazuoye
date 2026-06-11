@@ -1,0 +1,125 @@
+{
+  "description": "模块二测试数据：2个患者，分别使用T1和T2伤情模板",
+  "patients": [
+    {
+      "patient_id": "P001",
+      "template_id": "T1",
+      "description": "车祸多发伤，6个任务节点，含并行分支",
+      "tasks": [
+        {
+          "task_id": "T1_1",
+          "name": "急诊稳定",
+          "department": "emergency",
+          "duration": 10,
+          "dependencies": []
+        },
+        {
+          "task_id": "T1_2",
+          "name": "头部CT",
+          "department": "imaging",
+          "duration": 15,
+          "dependencies": [
+            "T1_1"
+          ]
+        },
+        {
+          "task_id": "T1_3",
+          "name": "神经外科会诊",
+          "department": "neurosurgery",
+          "duration": 20,
+          "dependencies": [
+            "T1_2"
+          ]
+        },
+        {
+          "task_id": "T1_4",
+          "name": "骨科会诊",
+          "department": "orthopedics",
+          "duration": 15,
+          "dependencies": [
+            "T1_2"
+          ]
+        },
+        {
+          "task_id": "T1_5",
+          "name": "手术方案确认",
+          "department": "emergency",
+          "duration": 10,
+          "dependencies": [
+            "T1_3",
+            "T1_4"
+          ]
+        },
+        {
+          "task_id": "T1_6",
+          "name": "ICU收治",
+          "department": "icu",
+          "duration": 15,
+          "dependencies": [
+            "T1_5"
+          ]
+        }
+      ]
+    },
+    {
+      "patient_id": "P002",
+      "template_id": "T2",
+      "description": "高处坠落伤，6个任务节点，含并行分支",
+      "tasks": [
+        {
+          "task_id": "T2_1",
+          "name": "急诊稳定",
+          "department": "emergency",
+          "duration": 10,
+          "dependencies": []
+        },
+        {
+          "task_id": "T2_2",
+          "name": "胸腹部CT",
+          "department": "imaging",
+          "duration": 20,
+          "dependencies": [
+            "T2_1"
+          ]
+        },
+        {
+          "task_id": "T2_3",
+          "name": "普外科会诊",
+          "department": "general_surgery",
+          "duration": 15,
+          "dependencies": [
+            "T2_2"
+          ]
+        },
+        {
+          "task_id": "T2_4",
+          "name": "胸外科会诊",
+          "department": "thoracic_surgery",
+          "duration": 15,
+          "dependencies": [
+            "T2_2"
+          ]
+        },
+        {
+          "task_id": "T2_5",
+          "name": "急诊手术",
+          "department": "general_surgery",
+          "duration": 10,
+          "dependencies": [
+            "T2_3",
+            "T2_4"
+          ]
+        },
+        {
+          "task_id": "T2_6",
+          "name": "ICU收治",
+          "department": "icu",
+          "duration": 15,
+          "dependencies": [
+            "T2_5"
+          ]
+        }
+      ]
+    }
+  ]
+}

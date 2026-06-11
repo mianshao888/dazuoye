@@ -1,0 +1,129 @@
+{
+  "templates": [
+    {
+      "template_id": "T1",
+      "name": "车祸多发伤（颅脑+骨折）",
+      "injuries": ["cranial", "fracture"],
+      "severity": "critical",
+      "tasks": [
+        { "task_id": "T1_1", "name": "急诊稳定", "department": "emergency", "duration": 10, "dependencies": [] },
+        { "task_id": "T1_2", "name": "头部CT", "department": "imaging", "duration": 15, "dependencies": ["T1_1"] },
+        { "task_id": "T1_3", "name": "神经外科会诊", "department": "neurosurgery", "duration": 20, "dependencies": ["T1_2"] },
+        { "task_id": "T1_4", "name": "骨科会诊", "department": "orthopedics", "duration": 15, "dependencies": ["T1_2"] },
+        { "task_id": "T1_5", "name": "手术方案确认", "department": "emergency", "duration": 10, "dependencies": ["T1_3", "T1_4"] },
+        { "task_id": "T1_6", "name": "ICU收治", "department": "icu", "duration": 15, "dependencies": ["T1_5"] }
+      ],
+      "medical_problems": [
+        {
+          "problem_id": "T1_P1",
+          "name": "颅内血肿",
+          "options": [
+            { "option_id": "T1_P1_A", "name": "开颅血肿清除术", "time_cost": 60, "benefit": 40 },
+            { "option_id": "T1_P1_B", "name": "微创钻孔引流术", "time_cost": 30, "benefit": 30 },
+            { "option_id": "T1_P1_C", "name": "保守观察治疗", "time_cost": 10, "benefit": 12 }
+          ]
+        },
+        {
+          "problem_id": "T1_P2",
+          "name": "开放性骨折",
+          "options": [
+            { "option_id": "T1_P2_A", "name": "切开复位内固定", "time_cost": 45, "benefit": 35 },
+            { "option_id": "T1_P2_B", "name": "外固定支架固定", "time_cost": 20, "benefit": 25 }
+          ]
+        }
+      ],
+      "time_budget": 100
+    },
+    {
+      "template_id": "T2",
+      "name": "高处坠落伤（腹部+胸部）",
+      "injuries": ["abdominal", "thoracic"],
+      "severity": "critical",
+      "tasks": [
+        { "task_id": "T2_1", "name": "急诊稳定", "department": "emergency", "duration": 10, "dependencies": [] },
+        { "task_id": "T2_2", "name": "胸腹部CT", "department": "imaging", "duration": 20, "dependencies": ["T2_1"] },
+        { "task_id": "T2_3", "name": "普外科会诊", "department": "general_surgery", "duration": 15, "dependencies": ["T2_2"] },
+        { "task_id": "T2_4", "name": "胸外科会诊", "department": "thoracic_surgery", "duration": 15, "dependencies": ["T2_2"] },
+        { "task_id": "T2_5", "name": "急诊手术", "department": "general_surgery", "duration": 10, "dependencies": ["T2_3", "T2_4"] },
+        { "task_id": "T2_6", "name": "ICU收治", "department": "icu", "duration": 15, "dependencies": ["T2_5"] }
+      ],
+      "medical_problems": [
+        {
+          "problem_id": "T2_P1",
+          "name": "腹腔出血",
+          "options": [
+            { "option_id": "T2_P1_A", "name": "开腹探查止血", "time_cost": 50, "benefit": 38 },
+            { "option_id": "T2_P1_B", "name": "介入栓塞止血", "time_cost": 35, "benefit": 30 },
+            { "option_id": "T2_P1_C", "name": "保守输血观察", "time_cost": 15, "benefit": 10 }
+          ]
+        },
+        {
+          "problem_id": "T2_P2",
+          "name": "气胸",
+          "options": [
+            { "option_id": "T2_P2_A", "name": "胸腔闭式引流", "time_cost": 20, "benefit": 28 },
+            { "option_id": "T2_P2_B", "name": "穿刺抽气减压", "time_cost": 10, "benefit": 18 }
+          ]
+        }
+      ],
+      "time_budget": 90
+    },
+    {
+      "template_id": "T3",
+      "name": "交通伤（骨折+软组织）",
+      "injuries": ["fracture", "soft_tissue"],
+      "severity": "severe",
+      "tasks": [
+        { "task_id": "T3_1", "name": "急诊评估", "department": "emergency", "duration": 8, "dependencies": [] },
+        { "task_id": "T3_2", "name": "X光检查", "department": "imaging", "duration": 10, "dependencies": ["T3_1"] },
+        { "task_id": "T3_3", "name": "骨科会诊", "department": "orthopedics", "duration": 15, "dependencies": ["T3_2"] },
+        { "task_id": "T3_4", "name": "清创处理", "department": "emergency", "duration": 20, "dependencies": ["T3_2"] },
+        { "task_id": "T3_5", "name": "骨折固定", "department": "orthopedics", "duration": 10, "dependencies": ["T3_3", "T3_4"] }
+      ],
+      "medical_problems": [
+        {
+          "problem_id": "T3_P1",
+          "name": "胫骨骨折",
+          "options": [
+            { "option_id": "T3_P1_A", "name": "髓内钉固定", "time_cost": 40, "benefit": 32 },
+            { "option_id": "T3_P1_B", "name": "石膏外固定", "time_cost": 15, "benefit": 18 }
+          ]
+        },
+        {
+          "problem_id": "T3_P2",
+          "name": "大面积软组织损伤",
+          "options": [
+            { "option_id": "T3_P2_A", "name": "清创缝合+VSD负压引流", "time_cost": 30, "benefit": 25 },
+            { "option_id": "T3_P2_B", "name": "简单清创包扎", "time_cost": 15, "benefit": 15 }
+          ]
+        }
+      ],
+      "time_budget": 80
+    },
+    {
+      "template_id": "T4",
+      "name": "重度颅脑损伤",
+      "injuries": ["cranial"],
+      "severity": "critical",
+      "tasks": [
+        { "task_id": "T4_1", "name": "急诊稳定+气管插管", "department": "emergency", "duration": 12, "dependencies": [] },
+        { "task_id": "T4_2", "name": "头部CT", "department": "imaging", "duration": 15, "dependencies": ["T4_1"] },
+        { "task_id": "T4_3", "name": "神经外科会诊", "department": "neurosurgery", "duration": 20, "dependencies": ["T4_2"] },
+        { "task_id": "T4_4", "name": "术前准备", "department": "neurosurgery", "duration": 10, "dependencies": ["T4_3"] },
+        { "task_id": "T4_5", "name": "ICU收治", "department": "icu", "duration": 15, "dependencies": ["T4_4"] }
+      ],
+      "medical_problems": [
+        {
+          "problem_id": "T4_P1",
+          "name": "急性硬膜外血肿",
+          "options": [
+            { "option_id": "T4_P1_A", "name": "开颅血肿清除+去骨瓣减压", "time_cost": 70, "benefit": 45 },
+            { "option_id": "T4_P1_B", "name": "微创钻孔引流", "time_cost": 30, "benefit": 28 },
+            { "option_id": "T4_P1_C", "name": "保守降颅压治疗", "time_cost": 10, "benefit": 10 }
+          ]
+        }
+      ],
+      "time_budget": 80
+    }
+  ]
+}

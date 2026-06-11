@@ -1,0 +1,121 @@
+{
+  "description": "模块三测试数据：2个患者，分别有2个和3个医疗问题",
+  "patients": [
+    {
+      "patient_id": "P001",
+      "description": "车祸多发伤，2个医疗问题，时间预算100分钟",
+      "time_budget": 100,
+      "problems": [
+        {
+          "problem_id": "P1",
+          "name": "颅内血肿",
+          "options": [
+            {
+              "option_id": "P1_A",
+              "name": "开颅血肿清除术",
+              "time_cost": 60,
+              "benefit": 40
+            },
+            {
+              "option_id": "P1_B",
+              "name": "微创钻孔引流术",
+              "time_cost": 30,
+              "benefit": 30
+            },
+            {
+              "option_id": "P1_C",
+              "name": "保守观察治疗",
+              "time_cost": 10,
+              "benefit": 12
+            }
+          ]
+        },
+        {
+          "problem_id": "P2",
+          "name": "开放性骨折",
+          "options": [
+            {
+              "option_id": "P2_A",
+              "name": "切开复位内固定",
+              "time_cost": 45,
+              "benefit": 35
+            },
+            {
+              "option_id": "P2_B",
+              "name": "外固定支架固定",
+              "time_cost": 20,
+              "benefit": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "patient_id": "P002",
+      "description": "高处坠落伤，3个医疗问题，时间预算90分钟",
+      "time_budget": 90,
+      "problems": [
+        {
+          "problem_id": "P1",
+          "name": "腹腔出血",
+          "options": [
+            {
+              "option_id": "P1_A",
+              "name": "开腹探查止血",
+              "time_cost": 50,
+              "benefit": 38
+            },
+            {
+              "option_id": "P1_B",
+              "name": "介入栓塞止血",
+              "time_cost": 35,
+              "benefit": 30
+            },
+            {
+              "option_id": "P1_C",
+              "name": "保守输血观察",
+              "time_cost": 15,
+              "benefit": 10
+            }
+          ]
+        },
+        {
+          "problem_id": "P2",
+          "name": "气胸",
+          "options": [
+            {
+              "option_id": "P2_A",
+              "name": "胸腔闭式引流",
+              "time_cost": 20,
+              "benefit": 28
+            },
+            {
+              "option_id": "P2_B",
+              "name": "穿刺抽气减压",
+              "time_cost": 10,
+              "benefit": 18
+            }
+          ]
+        },
+        {
+          "problem_id": "P3",
+          "name": "肋骨骨折",
+          "options": [
+            {
+              "option_id": "P3_A",
+              "name": "手术内固定",
+              "time_cost": 40,
+              "benefit": 30
+            },
+            {
+              "option_id": "P3_B",
+              "name": "胸带外固定",
+              "time_cost": 10,
+              "benefit": 15
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

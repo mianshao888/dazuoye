@@ -1,0 +1,138 @@
+{
+  "description": "模块一测试数据：6个患者，含3次状态更新事件",
+  "events": [
+    {
+      "timestamp": 0,
+      "type": "arrival",
+      "patient_id": "P001",
+      "injuries": [
+        "cranial",
+        "fracture"
+      ],
+      "severity": "critical",
+      "vitals": {
+        "heart_rate": 120,
+        "systolic_bp": 80,
+        "spo2": 91.0,
+        "gcs": 9
+      }
+    },
+    {
+      "timestamp": 2,
+      "type": "arrival",
+      "patient_id": "P002",
+      "injuries": [
+        "abdominal",
+        "thoracic"
+      ],
+      "severity": "critical",
+      "vitals": {
+        "heart_rate": 135,
+        "systolic_bp": 70,
+        "spo2": 87.0,
+        "gcs": 10
+      }
+    },
+    {
+      "timestamp": 5,
+      "type": "arrival",
+      "patient_id": "P003",
+      "injuries": [
+        "fracture",
+        "soft_tissue"
+      ],
+      "severity": "severe",
+      "vitals": {
+        "heart_rate": 90,
+        "systolic_bp": 120,
+        "spo2": 97.0,
+        "gcs": 15
+      }
+    },
+    {
+      "timestamp": 10,
+      "type": "arrival",
+      "patient_id": "P004",
+      "injuries": [
+        "cranial"
+      ],
+      "severity": "critical",
+      "vitals": {
+        "heart_rate": 55,
+        "systolic_bp": 175,
+        "spo2": 86.0,
+        "gcs": 6
+      }
+    },
+    {
+      "timestamp": 18,
+      "type": "arrival",
+      "patient_id": "P005",
+      "injuries": [
+        "fracture",
+        "soft_tissue"
+      ],
+      "severity": "moderate",
+      "vitals": {
+        "heart_rate": 82,
+        "systolic_bp": 125,
+        "spo2": 98.0,
+        "gcs": 15
+      }
+    },
+    {
+      "timestamp": 25,
+      "type": "status_change",
+      "patient_id": "P003",
+      "severity": "critical",
+      "vitals": {
+        "heart_rate": 140,
+        "systolic_bp": 65,
+        "spo2": 84.0,
+        "gcs": 10
+      },
+      "reason": "隐匿性腹腔出血，病情急剧恶化"
+    },
+    {
+      "timestamp": 30,
+      "type": "arrival",
+      "patient_id": "P006",
+      "injuries": [
+        "abdominal"
+      ],
+      "severity": "severe",
+      "vitals": {
+        "heart_rate": 108,
+        "systolic_bp": 88,
+        "spo2": 93.0,
+        "gcs": 14
+      }
+    },
+    {
+      "timestamp": 40,
+      "type": "status_change",
+      "patient_id": "P005",
+      "severity": "severe",
+      "vitals": {
+        "heart_rate": 110,
+        "systolic_bp": 95,
+        "spo2": 93.0,
+        "gcs": 14
+      },
+      "reason": "骨折处持续渗血，出现低血压趋势"
+    },
+    {
+      "timestamp": 50,
+      "type": "status_change",
+      "patient_id": "P001",
+      "severity": "severe",
+      "vitals": {
+        "heart_rate": 95,
+        "systolic_bp": 105,
+        "spo2": 95.0,
+        "gcs": 12
+      },
+      "reason": "经急诊处理后生命体征趋于稳定"
+    }
+  ]
+}
